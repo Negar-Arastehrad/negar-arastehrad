@@ -1,15 +1,19 @@
-<div align="center">
+ <div align="center">
 
-Hi 👋, I'm Negar<br>
-A frontend developer who turns ideas into interfaces<br>
-MSc in Computer Engineering 🎓<br><br>
+# Hi 👋, I'm Negar
 
+A frontend developer who turns ideas into interfaces
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/negar-arastehrad/) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:n.arasterad@gmail.com)<br><br>
+MSc in Computer Engineering 🎓
 
-# 💻 Tech Stack:
+## 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/negar-arastehrad/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:n.arasterad@gmail.com)
+
+</div>
+
+## 💻 Tech Stack
 
 **Languages**
 
@@ -44,17 +48,20 @@ MSc in Computer Engineering 🎓<br><br>
 ![i18next](https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white)
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logo=recharts&logoColor=white)
 
+## 📊 GitHub Stats
 
-# 📊 GitHub Stats:
+<div align="center">
+
 ![](https://github-readme-stats.vercel.app/api?username=negar-arastehrad&theme=catppuccin_mocha&hide_border=true&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=negar-arastehrad&theme=catppuccin_mocha&hide_border=true)<br><br>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=negar-arastehrad&theme=catppuccin_mocha&hide_border=true&include_all_commits=true&count_private=true&layout=compact)<br><br>
+
+![](https://nirzak-streak-stats.vercel.app/?user=negar-arastehrad&theme=catppuccin_mocha&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=negar-arastehrad&theme=catppuccin_mocha&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 </div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/negar-arastehrad/negar-arastehrad/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/negar-arastehrad/negar-arastehrad/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/negar-arastehrad/negar-arastehrad/output/pacman-contribution-graph.svg">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/negar-arastehrad/negar-arastehrad/output/pacman-contribution-graph.svg">
 </picture>
-
