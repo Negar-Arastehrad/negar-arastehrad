@@ -10,7 +10,6 @@ MSc in Computer Engineering 🎓<br><br>
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:n.arasterad@gmail.com)<br><br>
 
 # 💻 Tech Stack:
-### 💻 Tech Stack:
 
 **Languages**
 
